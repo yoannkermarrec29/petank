@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="100" height="94" viewBox="0 0 100 94">
+ <defs><clipPath id="edge"><circle cx="43" cy="45" r="41.5"/></clipPath></defs>
+ <circle cx="43" cy="45" r="41.5" fill="#384e26"/>
+ <g clip-path="url(#edge)" stroke="#fffaf0" stroke-width="4.3" fill="none">
+   <path d="M12 5Q15 70 86 77M23-4Q25 57 92 65"/>
+ </g>
+ <circle cx="88" cy="80" r="10.5" fill="#ae4421"/>
+</svg>
